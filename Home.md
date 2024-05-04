@@ -27,4 +27,17 @@ reboot the system
 `nvcc --version`
 
 # 4 - Install CuDNN
-## 4.1 - first, download the version of CuDNN from website [CuDNN](https://developer.nvidia.com/downloads/compute/cudnn/secure/8.9.3/local_installers/12.x/cudnn-local-repo-ubuntu2204-8.9.3.28_1.0-1_amd64.deb/)
+## 4.1 - first, download the version of CuDNN from website [CuDNN](https://developer.nvidia.com/downloads/compute/cudnn/secure/8.9.3/local_installers/12.x/cudnn-local-repo-ubuntu2204-8.9.3.28_1.0-1_amd64.deb/)  
+Choose the preferable version  
+## 4.2 - install the package
+`sudo dpkg -i cudnn-local-repo-ubuntu2204-8.9.3.28_1.0-1_amd64.deb`
+## 4.3 - copy the key to share
+`sudo cp /var/cudnn-local-repo-ubuntu2204-8.9.3.28/cudnn-local-7F7A158C-keyring.gpg /usr/share/keyrings/`  
+and 
+## 4.4 Test them with torch
+`import torch
+print(torch.cuda.is_available())`  
+the output should be `true`  
+or with tensorflow
+`import tensorflow as tf
+print("Num GPUs Available: ", tf.config.list_physical_devices('GPU') , len(tf.config.list_physical_devices('GPU')))`
