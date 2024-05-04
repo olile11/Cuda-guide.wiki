@@ -27,4 +27,4 @@ reboot the system
 `nvcc --version`
 
 # 4 - Install CuDNN
-## 4.1 - first, download the version of CuDNN from website [https://developer.nvidia.com/downloads/compute/cudnn/secure/8.9.3/local_installers/12.x/cudnn-local-repo-ubuntu2204-8.9.3.28_1.0-1_amd64.deb/]
+## 4.1 - first, download the version of CuDNN from website [CuDNN](https://developer.nvidia.com/downloads/compute/cudnn/secure/8.9.3/local_installers/12.x/cudnn-local-repo-ubuntu2204-8.9.3.28_1.0-1_amd64.deb/)
