@@ -1,3 +1,4 @@
+
 # 1 - Prepare the machine 
 ## 1.1 - Check if Your GPU is Capable of Running CUDA  
 `lspci | grep -i nvidia`  
@@ -10,10 +11,12 @@ and them install the recommended version: for exemple "nvidia-driver-535"
 or Alternatively, install it automatically  
 `sudo apt auto-install`  
 finally, reboot the system  
+
 # 2 - Check the gcc version  
 `gcc -version`  
 if not installed, run the below command to install   
 `sudo apt install gcc`  
+
 # 3 - Installing cuda   
 ## 3.1 - first, update the local repository  
 `sudo apt update && sudo apt upgrade`
@@ -22,3 +25,6 @@ if not installed, run the below command to install
 reboot the system
 ## 3.3 Verify the system
 `nvcc --version`
+
+# 4 - Install CuDNN
+## 4.1 - first, download the version of CuDNN from website [https://developer.nvidia.com/downloads/compute/cudnn/secure/8.9.3/local_installers/12.x/cudnn-local-repo-ubuntu2204-8.9.3.28_1.0-1_amd64.deb/]
