@@ -35,7 +35,7 @@ Choose the preferable version
 `sudo cp /var/cudnn-local-repo-ubuntu2204-8.9.3.28/cudnn-local-7F7A158C-keyring.gpg /usr/share/keyrings/`  
 and 
 ## 4.4 Test them with torch
-`import torch
+`import torch  
 print(torch.cuda.is_available())`  
 the output should be `true`  
 or with tensorflow
