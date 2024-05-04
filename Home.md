@@ -35,9 +35,9 @@ Choose the preferable version
 `sudo cp /var/cudnn-local-repo-ubuntu2204-8.9.3.28/cudnn-local-7F7A158C-keyring.gpg /usr/share/keyrings/`  
 and 
 ## 4.4 Test them with torch
-`import torch  
-print(torch.cuda.is_available())`  
+`import torch`  
+`print(torch.cuda.is_available())`  
 the output should be `true`  
 or with tensorflow
-`import tensorflow as tf
-print("Num GPUs Available: ", tf.config.list_physical_devices('GPU') , len(tf.config.list_physical_devices('GPU')))`
+`import tensorflow as tf`  
+`print("Num GPUs Available: ", tf.config.list_physical_devices('GPU') , len(tf.config.list_physical_devices('GPU')))`
