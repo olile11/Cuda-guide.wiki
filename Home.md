@@ -41,3 +41,5 @@ the output should be `true`
 or with tensorflow
 `import tensorflow as tf`  
 `print("Num GPUs Available: ", tf.config.list_physical_devices('GPU') , len(tf.config.list_physical_devices('GPU')))`
+
+[source:](https://www.liberiangeek.net/2024/04/install-cuda-on-ubuntu-24-04/)
